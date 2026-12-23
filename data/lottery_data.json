@@ -29389,8 +29389,13 @@
           ]
         ]
       },
-      "winning": "",
-      "hits": {}
+      "winning": "6378",
+      "hits": {
+        "head": 6,
+        "hundred": 2,
+        "ten": 5,
+        "tail": 8
+      }
     },
     {
       "period": "344",
@@ -30285,6 +30290,6 @@
       "hits": {}
     }
   ],
-  "lastUpdate": 1798033235084,
-  "version": 1798033235
+  "lastUpdate": 1798036238030,
+  "version": 1798036238
 }
